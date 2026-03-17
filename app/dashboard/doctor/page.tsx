@@ -45,7 +45,7 @@ export default function DoctorPage() {
             <table>
               <thead>
                 <tr>
-                  <th>Token #</th>
+                  <th>Token</th>
                   <th>Patient Name</th>
                   <th>Status</th>
                   <th>Action</th>

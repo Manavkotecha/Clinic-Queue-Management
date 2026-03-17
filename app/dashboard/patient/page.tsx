@@ -15,7 +15,7 @@ const TIME_SLOTS = [
   "15:00-15:15","15:15-15:30","15:30-15:45","15:45-16:00",
 ];
 
-function todayStr() {
+function todayDate() {
   return new Date().toISOString().split("T")[0];
 }
 
@@ -23,7 +23,7 @@ export default function PatientPage() {
   const [appointment, setAppointment] = useState<Appointment[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [date, setDate] = useState(todayStr());
+  const [date, setDate] = useState(todayDate());
   const [slot, setSlot] = useState(TIME_SLOTS[0]);
   const [booking, setBooking] = useState(false);
   const [bookingError, setBookingError] = useState("");
@@ -88,7 +88,7 @@ export default function PatientPage() {
                 className="form-input"
                 type="date"
                 value={date}
-                min={todayStr()}
+                min={todayDate()}
                 onChange={(e) => setDate(e.target.value)}
                 required
               />
